@@ -12,11 +12,16 @@ p{
 img{
     height: 500px;
     width: 500px;
-    border-radius: 100px;
 }
 
+@media (max-width: 600px){
+    img{
+        height: auto;
+        width: 100%;
+    }
+}
 video{
-    height: 500px;
+    width: 100%;
 }
 
 ol{
@@ -44,10 +49,17 @@ h1{
 
 nav{
     display: flex;
-    flex-direction: row;
+    flex-direction: column;
     gap: 20px;
     }
 
+    @media (min-width: 1024px){
+        nav{
+            display: flex;
+            flex-direction: row;
+            gap: 50px;
+        }
+    }
     #p1{
         font-style: italic;
     }
@@ -64,4 +76,10 @@ nav{
         display: grid;
         grid-template-columns: 33% 33% 33%;
     }
-}
+
+    @media (max-width: 1024px){
+        .grid{
+            display: grid;
+        }
+    }
+
