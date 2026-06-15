@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Website</title>
+
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            padding: 20px;
+        }
+
+        
+        nav{
+            display: flex;
+            flex-direction: column;
+        }
+
+        nav a{
+            text-decoration: none;
+            padding: 10px;
+            color: black;
+        }
+
+        
+        @media (min-width: 768px){
+            nav{
+                flex-direction: row;
+                gap: 20px;
+            }
+        }
+
+        
+        img{
+            width: 200px;
+            border-radius: 20px; 
+        }
+
+
+        video{
+            width: 25%;
+            padding: 10px;
+            background-color: purple; 
+        }
+
+        
+        table{
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+
+        th, td{
+            border: 1px solid lightblue;
+            padding: 10px;
+            text-align: center;
+        }
+
+        th{
+            background-color: green;
+        }
+
+        
+        button{
+            border: none;
+            padding: 12px 20px;
+            margin-top: 20px;
+            background-color: purple; 
+            color:red;
+            cursor: pointer;
+        }
+
+        button:hover{
+            opacity: 0.8;
+        }
+
+
+        .grid-container{
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 10px;
+            margin-top: 20px;
+        }
+
+        .box{
+            border: 1px solid black;
+            padding: 20px;
+            text-align: center;
+        }
+
+
+        @media (max-width: 767px){
+            .grid-container{
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">Contact</a>
+    </nav>
+
+    <h1>Responsive Website</h1>
+
+    <img src="rcb.jpg" alt="Sample Image">
+
+    <br><br>
+
+    <video controls>
+        <source src="mummy bday 26.mp4" type="video/mp4">
+    </video>
+
+    <table>
+        <tr>
+            <th>name</th>
+            <th>age</th>
+            <th>department</th>
+        </tr>
+        <tr>
+            <td>sindhuja</td>
+            <td>19</td>
+            <td>Cyber</td>
+        </tr>
+        <tr>
+            <td>gowsalya</td>
+            <td>19</td>
+            <td>Cyber</td>
+        </tr>
+    </table>
+
+    <button>Click Me</button>
+
+    <div class="grid-container">
+        <div class="box">1</div>
+        <div class="box">2</div>
+        <div class="box">3</div>
+        <div class="box">4</div>
+        <div class="box">5</div>
+        <div class="box">6</div>
+        <div class="box">7</div>
+        <div class="box">8</div>
+    </div>
+
+</body>
+</html>
